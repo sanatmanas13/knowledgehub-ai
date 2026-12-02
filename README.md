@@ -131,7 +131,7 @@ http://127.0.0.1:8000
 Open another terminal.
 
 ```bash
-python gradio_app.py
+python gradio_ui.py
 ```
 
 Frontend:
